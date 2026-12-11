@@ -26,17 +26,7 @@ Bug Reports Portfolio( Manual QA )
 | [#5](https://github.com/yuliachain-jpg/Bug-report-my-works/issues/5) | Игра Tap Tap Arrow зависает на экране загрузки и не запускается | Blocker | High | Критическая ошибка запуска |
 https://drive.google.com/file/d/1gyg-HwSJmA4t3E3Kc-iSiNU5YLwIHfOr/view?usp=drivesdk
 https://drive.google.com/file/d/1gyg-HwSJmA4t3E3Kc-iSiNU5YLwIHfOr/view?usp=drivesdk
-| Поле | Описание |
-|---|---|
-| **Bug ID** | BUG-005 |
-| **Summary** | Отображение технического JSON вместо пользовательского сообщения |
-| **Предусловие** | Пользователь выбирает услугу |
-| **Шаги воспроизведения** | 1. Выбрать услугу «Консультация рефлексотерапевта».<br>2. Проверить ответ бота. |
-| **Ожидаемый результат** | Бот должен продолжить диалог понятным сообщением для пользователя. |
-| **Фактический результат** | Вместо пользовательского сообщения отображается JSON с датой и идентификатором услуги. |
-| **Severity** | Major |
-| **Priority** | High |
-| **Скриншот** | [Посмотреть скриншот](https://drive.google.com/file/d/1gyg-HwSJmA4t3E3Kc-iSiNU5YLwIHfOr/view?usp=drivesdk) |
+
 
 ###Примечание:
 
