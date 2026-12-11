@@ -24,8 +24,6 @@ Bug Reports Portfolio( Manual QA )
 | [#3](https://github.com/yuliachain-jpg/Bug-report-my-works/issues/3) | Не отображается текст уведомления об ошибке | Minor | Low | Проблема отображения сообщения |
 | [#4](https://github.com/yuliachain-jpg/Bug-report-my-works/issues/4) | Пустые чекбоксы в фильтре категорий IT Transition | Major | High | Нарушена работа фильтра |
 | [#5](https://github.com/yuliachain-jpg/Bug-report-my-works/issues/5) | Игра Tap Tap Arrow зависает на экране загрузки и не запускается | Blocker | High | Критическая ошибка запуска |
-https://drive.google.com/file/d/1gyg-HwSJmA4t3E3Kc-iSiNU5YLwIHfOr/view?usp=drivesdk
-https://drive.google.com/file/d/1gyg-HwSJmA4t3E3Kc-iSiNU5YLwIHfOr/view?usp=drivesdk
 
 
 ###Примечание:
