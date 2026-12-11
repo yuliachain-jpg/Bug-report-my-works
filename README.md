@@ -24,8 +24,19 @@ Bug Reports Portfolio( Manual QA )
 | [#3](https://github.com/yuliachain-jpg/Bug-report-my-works/issues/3) | Не отображается текст уведомления об ошибке | Minor | Low | Проблема отображения сообщения |
 | [#4](https://github.com/yuliachain-jpg/Bug-report-my-works/issues/4) | Пустые чекбоксы в фильтре категорий IT Transition | Major | High | Нарушена работа фильтра |
 | [#5](https://github.com/yuliachain-jpg/Bug-report-my-works/issues/5) | Игра Tap Tap Arrow зависает на экране загрузки и не запускается | Blocker | High | Критическая ошибка запуска |
+https://drive.google.com/file/d/1gyg-HwSJmA4t3E3Kc-iSiNU5YLwIHfOr/view?usp=drivesdk
 
+BUG-005 — Отображение технического JSON вместо пользовательского сообщения
 
+Поле| Описание
+Предусловие| Пользователь выбирает услугу
+Шаги воспроизведения| 1. Выбрать услугу «Консультация рефлексотерапевта».<br>2. Проверить ответ бота.
+Ожидаемый результат| Бот должен продолжить диалог понятным сообщением для пользователя.
+Фактический результат| Вместо пользовательского сообщения отображается JSON с датой и идентификатором услуги.
+Серьёзность (Severity)| Major
+Приоритет (Priority)| High
+Краткое описание (Summary)| Отображение технического JSON вместо пользовательского сообщения.
+Скриншот| "Посмотреть скриншот" (https://drive.google.com/file/d/1gyg-HwSJmA4t3E3Kc-iSiNU5YLwIHfOr/view?usp=drivesdk)
 
 ###Примечание:
 
